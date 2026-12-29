@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        #main {
+            text-align:center;
+            text-shadow: 2px 2px 5px gray;
+        }
+    </style>
+</head>
+<body>
+    <h1 id ="main">My Portfolio</h1>
+    <p>Welcome to my portfolio!</p>
+
+    <img src="my pic.jpeg" width="200" height="200" alt="My Picture">
+    <h3> Aarish Garg </h3>
+
+    <ul>
+        <li> Branch: Information Technology </li>
+        <li> Year: 1st Year </li>
+        <li> Role: Frontend Developer </li>
+        <li> Skills: basics of HTML, CSS, JavaScript </li>
+    </ul>
+    <section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I am Aarish, a BTech IT student
+        interested in web development and technology.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="container">
+        <p>HTML</p>
+        <p>CSS</p>
+        <p>C++</p>
+        <p>JavaScript</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    
+    <h2>To check my profile</h2><br>
+    <p> Click on the links below </p>
+    <a href ="https://www.linkedin.com/in/aarish-garg-1b0a4b1b9/" target="_blank">LinkedIn</a> <br>
+    <a href ="https://www.instagram.com/?e=1348020https://www.instagram.com/?e=1348020https://www.instagram.com/?e=1348020" target="_blank">Instagram</a> <br>
+    <a href ="https://mail.google.com/mail/u/0/#inbox" target="_blank">Gmail</a> <br>
+
+    <h2> Contact Form</h2>
+    <form action="mailto:aarishgarg@example.com" method="post" enctype="text/plain">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+
+        <label for="know">How did you know me?</label><br>
+        <select id="know" name="know" required>
+            <option value="">Select an option</option>
+            <option value="classmate">Classmate</option>
+            <option value="friend">Friend</option>
+            <option value="family">Family</option>
+            <option value="other">Other</option>
+        </select><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+
+</section>
+
+
+
+</body>
+</html>

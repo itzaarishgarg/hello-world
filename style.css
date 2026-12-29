@@ -1,0 +1,127 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    padding: 30px;
+}
+
+/* MAIN TITLE */
+h1 {
+    text-align: center;
+    color: #38bdf8;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+/* PROFILE PHOTO */
+img {
+    display: block;
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    margin: 20px 0;
+}
+
+/* HEADINGS */
+h2 {
+    color: #38bdf8;
+    font-size: 26px;
+    margin: 25px 0 12px;
+}
+
+h3 {
+    color: white;
+    font-size: 22px;
+}
+
+/* PARAGRAPHS */
+p, li {
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+/* LINKS */
+a {
+    color: #f1f6f8;
+    text-decoration: none;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: white;
+}
+
+/* SECTIONS */
+section {
+    background: #172033;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 850px;
+    margin: 25px auto;
+}
+
+/* FORM */
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background: #0f172a;
+    color: white;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    width: auto;
+    background: #0284c7;
+    cursor: pointer;
+    border: none;
+    padding: 12px 22px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    img {
+        width: 150px;
+        height: 150px;
+    }
+
+    section {
+        padding: 16px;
+    }
+}
