@@ -1,0 +1,132 @@
+
+/* Basic Styling */
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #080b0e;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: black;
+}
+
+.navbar span {
+    color: gray;
+}
+
+.links a {
+    text-decoration: none;
+    color: #53647d;
+    margin: 12px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Main Section */
+
+.main {
+    background-color: #0c1014;
+    color: white;
+    padding: 70px 14%;
+    min-height: 550px;
+}
+
+.company {
+    color: turquoise;
+    letter-spacing: 3px;
+    font-size: 16px;
+}
+
+h1 {
+    font-size: 55px;
+}
+
+.description {
+    color: lightgray;
+    font-size: 18px;
+    line-height: 1.6;
+    width: 450px;
+}
+
+.second {
+    background-color: transparent;
+    border: 1px solid gray;
+    margin-left: 10px;
+}
+
+/* Company Details */
+
+.details {
+    display: flex;
+    margin-top: 45px;
+    border-top: 1px solid gray;
+    width: 550px;
+}
+
+.details div {
+    padding: 15px;
+    border-right: 1px solid gray;
+}
+
+.details h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.details p {
+    color: lightgray;
+    font-size: 10px;
+}
+
+/* Mobile Screen */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .links {
+        margin: 15px;
+        text-align: center;
+    }
+
+    .main {
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .description {
+        width: 100%;
+    }
+
+    .details {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .details div {
+        width: 35%;
+    }
+
+}
